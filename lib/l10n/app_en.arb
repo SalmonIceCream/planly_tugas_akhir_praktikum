@@ -1,0 +1,482 @@
+{
+  "@@locale": "en",
+  "cancel": "Cancel",
+  "delete": "Delete",
+  "save": "Save",
+  "retry": "Try again",
+  "saveChanges": "Save changes",
+  "checkConnection": "Check your internet connection.",
+  "pullToRetry": "Check your internet connection, then pull down to try again.",
+  "genericError": "Something went wrong. Check your internet connection.",
+  "genericErrorRetry": "Something went wrong. Try again.",
+  "saveFailed": "Couldn't save. Check your internet connection.",
+  "userFallback": "User",
+  "noTime": "No time set",
+  "nDays": "{count, plural, =1{1 day} other{{count} days}}",
+  "@nDays": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "comingSoon": "Coming soon ({phase}).",
+  "@comingSoon": {
+    "placeholders": {
+      "phase": {}
+    }
+  },
+  "aiLanguageName": "English",
+  "fieldRequired": "{label} is required",
+  "@fieldRequired": {
+    "placeholders": {
+      "label": {}
+    }
+  },
+  "invalidEmail": "Invalid email format",
+  "min6Chars": "At least 6 characters",
+  "bioUnsupported": "This device doesn't support biometrics or a screen lock.",
+  "bioCancelled": "Authentication cancelled.",
+  "bioNotEnrolled": "No fingerprint or face is enrolled on this device.",
+  "bioPasscodeNotSet": "Set up a screen lock (PIN/pattern) on this device first.",
+  "bioLockedOut": "Too many attempts. Try again later.",
+  "bioFailed": "Authentication failed. Try again.",
+  "bioEnableReason": "Enable biometric lock",
+  "unlockPlanlyReason": "Unlock Planly",
+  "planlyLocked": "Planly is locked",
+  "useBiometricToUnlock": "Use your fingerprint or face to unlock.",
+  "unlock": "Unlock",
+  "signOutAccount": "Sign out",
+  "loginSubtitle": "Sign in to continue your campaigns.",
+  "signIn": "Sign in",
+  "noAccountRegister": "Don't have an account? Sign up",
+  "accountCreated": "Account created. Check your email to verify, then sign in.",
+  "createAccount": "Create account",
+  "registerSubtitle": "Start planning your first campaign.",
+  "fullName": "Full name",
+  "name": "Name",
+  "passwordMinHint": "Password (min. 6 characters)",
+  "repeatPassword": "Repeat password",
+  "passwordMismatch": "Passwords don't match",
+  "signUp": "Sign up",
+  "haveAccountSignIn": "Already have an account? Sign in",
+  "homeLoadError": "Couldn't load content. Check your internet connection, then pull down to try again.",
+  "noContentToday": "No content scheduled for today.",
+  "remTomorrowTitle": "Tomorrow: {title}",
+  "@remTomorrowTitle": {
+    "placeholders": {
+      "title": {}
+    }
+  },
+  "remTomorrowBody": "Make sure the content is ready. Current status: {status}.",
+  "@remTomorrowBody": {
+    "placeholders": {
+      "status": {}
+    }
+  },
+  "remReviewTitle": "Review deadline in 2 days",
+  "remReviewBody": "{title} is still {status}.",
+  "@remReviewBody": {
+    "placeholders": {
+      "title": {},
+      "status": {}
+    }
+  },
+  "remOverdueTitle": "Content overdue",
+  "remOverdueBody": "{title} hasn't been published. Publish or reschedule it.",
+  "@remOverdueBody": {
+    "placeholders": {
+      "title": {}
+    }
+  },
+  "remPublishTitle": "Time to publish",
+  "remCampaignEndsTitle": "Campaign ends tomorrow",
+  "notifChannelDescription": "Reminders for content production and publish schedules",
+  "notifTestBody": "Reminder notifications are working 🎉",
+  "locServiceOff": "Location services are off. Turn on GPS in settings.",
+  "locDenied": "Location permission denied.",
+  "locDeniedForever": "Location permission permanently denied. Enable it in the app settings.",
+  "locTimeout": "Couldn't get your location. Try again in an open area.",
+  "campaignName": "Campaign name",
+  "objectiveHint": "Objective (e.g. Recruitment, Awareness)",
+  "audienceHint": "Target audience (e.g. Students aged 18–24)",
+  "pickCampaignPeriod": "Select campaign period",
+  "periodRequired": "Period is required",
+  "budgetOptional": "Budget (optional)",
+  "locationOptional": "Location (optional)",
+  "locationNameHint": "Location name (e.g. UPN Veteran Yogyakarta)",
+  "createCampaign": "Create campaign",
+  "archiveCampaignQ": "Archive campaign?",
+  "archiveCampaignBody": "The campaign will be hidden from the list.",
+  "archive": "Archive",
+  "archiveFailed": "Couldn't archive. Check your internet connection.",
+  "campaignNotFound": "Campaign not found",
+  "spentActual": "Spent (actual)",
+  "mapPinHint": "Tap the map to drop a pin, or use your location.",
+  "useMyLocation": "Use my location",
+  "metersFromYou": "{m} m from your location",
+  "@metersFromYou": {
+    "placeholders": {
+      "m": {}
+    }
+  },
+  "kmFromYou": "{km} km from your location",
+  "@kmFromYou": {
+    "placeholders": {
+      "km": {}
+    }
+  },
+  "campaignLocation": "Campaign location",
+  "calcDistance": "Calculate distance from my location",
+  "searchHint": "Search campaigns or content",
+  "campaignsLoadFailed": "Couldn't load campaigns",
+  "notFound": "No results",
+  "tryOtherKeyword": "Try a different keyword.",
+  "noCampaignsYet": "No campaigns yet",
+  "noCampaignsBody": "Tap \"New campaign\" to start planning your first campaign.",
+  "content": "Content",
+  "moveToDate": "Move to date",
+  "moveContentQ": "Move content?",
+  "moveConflictBody": "Moving this content skips past {count, plural, =1{1 other content item} other{{count} other content items}} in the same campaign and may change the campaign timeline.",
+  "@moveConflictBody": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "movedTo": "Moved to {date}",
+  "@movedTo": {
+    "placeholders": {
+      "date": {}
+    }
+  },
+  "moveFailed": "Couldn't move. Check your internet connection.",
+  "noContent": "No content",
+  "nContents": "{count, plural, =1{1 content item} other{{count} content items}}",
+  "@nContents": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "contentLoadFailed": "Couldn't load content",
+  "noContentYet": "No content yet",
+  "addContentFromCampaign": "Add content from the campaign detail page.",
+  "deleteContentQ": "Delete content?",
+  "deleteContentBody": "The content and its brief will be permanently deleted.",
+  "deleteFailed": "Couldn't delete. Check your internet connection.",
+  "contentNotFound": "Content not found",
+  "briefEmpty": "The brief is empty. Tap the edit icon to fill in the hook, copy, and CTA.",
+  "photoUploadFailed": "Couldn't upload the photo. Check your internet connection.",
+  "contentTitle": "Content title",
+  "title": "Title",
+  "schedule": "Schedule",
+  "setTimeOptional": "Set time (optional)",
+  "savedAsWib": "Saved as {time} WIB",
+  "@savedAsWib": {
+    "placeholders": {
+      "time": {}
+    }
+  },
+  "pillarHint": "Pick a suggestion below or type your own",
+  "ctaHint": "CTA (e.g. Learn More, Sign up now)",
+  "hashtagHint": "#hashtag #more",
+  "internalNotes": "Internal notes",
+  "visualAsset": "Visual asset",
+  "saveContent": "Save content",
+  "timelineEmpty": "The timeline is empty",
+  "timelineEmptyBody": "Tap \"Add content\" to schedule your first content.",
+  "noScheduledContent": "No content scheduled yet",
+  "publishedOfTotal": "{published} of {total} content items published",
+  "@publishedOfTotal": {
+    "placeholders": {
+      "published": {},
+      "total": {}
+    }
+  },
+  "timezones": "Time zones",
+  "scheduleReadAsWib": "Schedule is read as WIB",
+  "statusChangeFailed": "Couldn't change the status. Check your internet connection.",
+  "contentProgress": "Content progress",
+  "contentPublished": "Content has been published 🎉",
+  "nextStatus": "Next: {status}",
+  "@nextStatus": {
+    "placeholders": {
+      "status": {}
+    }
+  },
+  "backToStatus": "Back to {status}",
+  "@backToStatus": {
+    "placeholders": {
+      "status": {}
+    }
+  },
+  "advanceToStatus": "Move to {status}",
+  "@advanceToStatus": {
+    "placeholders": {
+      "status": {}
+    }
+  },
+  "followersCount": "{count} followers",
+  "@followersCount": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "reachTotalPeak": "Total {total} · Peak {peak} on {date}",
+  "@reachTotalPeak": {
+    "placeholders": {
+      "total": {},
+      "peak": {},
+      "date": {}
+    }
+  },
+  "accountOverview": "Account overview",
+  "accountOverviewNote": "All account activity in the last {count} days, including from older posts.",
+  "@accountOverviewNote": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "postPerformance": "Post performance",
+  "accountsEngaged": "Accounts engaged",
+  "interactions": "Interactions",
+  "topPost": "Top post",
+  "tapStageToChange": "Tap a stage to change the status.",
+  "current": "Current",
+  "photoLoadFailed": "Photo couldn't be loaded",
+  "noPhotoYet": "No photo yet",
+  "retakePhoto": "Retake photo",
+  "takePhoto": "Take photo",
+  "gallery": "Gallery",
+  "cameraOpenFailed": "Couldn't open the camera. Check the camera permission in device settings.",
+  "retake": "Retake",
+  "chooseAnother": "Choose another",
+  "usePhoto": "Use photo",
+  "messageSendFailed": "Message couldn't be sent. Check your internet connection.",
+  "addMember": "Add member",
+  "planlyAccountEmail": "Planly account email",
+  "add": "Add",
+  "memberAdded": "Member added.",
+  "addMemberFailed": "Couldn't add the member. Check your internet connection.",
+  "chatLoadFailed": "Couldn't load the chat. Check your internet connection.",
+  "noMessagesYet": "No messages yet.\nStart the discussion for this campaign.",
+  "writeMessage": "Write a message",
+  "feedbackEmpty": "Please write your impressions or suggestions first.",
+  "sendFailed": "Couldn't send. Check your internet connection.",
+  "feedbackThanks": "Thanks for your feedback!",
+  "feedbackTitle": "Feedback",
+  "feedbackSubtitle": "Tell us about your experience with the course and this app.",
+  "rating": "Rating",
+  "nStars": "{count, plural, =1{1 star} other{{count} stars}}",
+  "@nStars": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "pickRatingFirst": "Pick a rating first",
+  "impressions": "Impressions",
+  "suggestions": "Suggestions",
+  "send": "Send",
+  "signOutQ": "Sign out?",
+  "signOutBody": "You'll need to sign in again to open your campaigns.",
+  "signOut": "Sign out",
+  "testNotifScheduled": "Test notification scheduled; it will appear in about 10 seconds.",
+  "testNotifFailed": "Couldn't schedule the test notification.",
+  "chooseFromGallery": "Choose from gallery",
+  "removePhoto": "Remove photo",
+  "changeName": "Change name",
+  "brickBreakerSubtitle": "Break all the bricks and chase your best score",
+  "feedbackTileSubtitle": "Feedback for the course and the app",
+  "testNotif": "Test notification",
+  "testNotifSubtitle": "Send a sample reminder in 10 seconds",
+  "darkMode": "Dark mode",
+  "darkModeSubtitle": "Easier on the eyes in low light",
+  "biometricLock": "Biometric lock",
+  "biometricLockSubtitle": "Unlock the app with your fingerprint or face",
+  "connectInstagram": "Connect Instagram",
+  "igConnectIntro": "Insight data is fetched directly from your Instagram Business / Creator account through the Instagram API.",
+  "igConnectSteps": "1. Open developers.facebook.com → My Apps → create an app (Business type).\n2. Add the \"Instagram\" product → API setup with Instagram login.\n3. Add your Instagram account (must be Professional) and grant instagram_business_basic + instagram_business_manage_insights.\n4. Click \"Generate token\" for your account, copy it, then paste it below.",
+  "tokenStoredNote": "The token is stored encrypted on this device and never goes into the app code.",
+  "connect": "Connect",
+  "igNotConnected": "Instagram isn't connected yet.",
+  "igConnectFailed": "Couldn't connect to Instagram. Check your internet connection.",
+  "connStatusFailed": "Couldn't read the connection status",
+  "igConnectPitch": "See your campaign posts' reach and engagement straight from Instagram.",
+  "adsRecSubtitle": "Promotion suggestions based on performance",
+  "noPostsInRange": "No posts in the last {range} days.",
+  "@noPostsInRange": {
+    "placeholders": {
+      "range": {}
+    }
+  },
+  "posts": "Posts",
+  "disconnectInstagram": "Disconnect Instagram",
+  "noReachData": "No reach data yet.",
+  "dailyReach": "Daily reach",
+  "avgPerDay": "{value} average / day",
+  "@avgPerDay": {
+    "placeholders": {
+      "value": {}
+    }
+  },
+  "noCaption": "(no caption)",
+  "adsNoPosts": "No Instagram posts within this campaign period (last 30 days).",
+  "aiKeyTitle": "AI API key (Gemini)",
+  "aiKeyBody": "Create a free key at aistudio.google.com/apikey, then paste it here. It is stored encrypted on this device, not in the app code.",
+  "changeAiKey": "Change AI API key",
+  "adsRecIntro": "AI-generated paid promotion suggestions, based on Instagram performance and remaining budget.",
+  "createCampaignFirst": "Create a campaign first to use this feature.",
+  "connectIgFirst": "Connect Instagram first so the AI has performance data.",
+  "analyzing": "Analyzing...",
+  "analyzeWithAi": "Analyze with AI",
+  "adsDisclaimer": "This recommendation is AI-generated from the available data and is only a planning suggestion. It is not actual spend, and no ads are run automatically.",
+  "usedActual": "Spent (actual)",
+  "remaining": "Remaining",
+  "loadingRates": "Loading exchange rates...",
+  "shownInIdr": "{error} (shown in IDR)",
+  "@shownInIdr": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "ratesAsOf": "Rates as of {date}",
+  "@ratesAsOf": {
+    "placeholders": {
+      "date": {}
+    }
+  },
+  "promoteThis": "🔥 Promote this content",
+  "noAdsNeeded": "⏸ No ads needed yet",
+  "why": "Why",
+  "suggestedBudget": "Suggested budget",
+  "duration": "Duration",
+  "ratesFetchFailed": "Couldn't fetch exchange rates. Check your internet connection.",
+  "aiKeyMissing": "The AI API key is not set in .env (LLM_API_KEY).",
+  "aiNoAnswer": "The AI didn't return an answer. Try again.",
+  "aiUnreadable": "The AI's answer couldn't be read. Try again.",
+  "aiQuota": "AI quota exceeded. Try again in a moment.",
+  "aiRejected": "Google rejected the request. Check the API key and model access.",
+  "aiModelNotFound": "AI model not found.",
+  "aiServerError": "The AI server is having problems. Try again later.",
+  "aiTimeout": "The AI took too long to respond. Try again.",
+  "aiUnreachable": "Couldn't reach the AI. Check your internet connection.",
+  "aiCallFailed": "AI call failed ({type}).",
+  "@aiCallFailed": {
+    "placeholders": {
+      "type": {}
+    }
+  },
+  "aiNoIdeas": "The AI hasn't found any ideas. Try shaking again.",
+  "yourCampaign": "your campaign",
+  "ideaWhy": "The {angle} angle fits the {stage} stage.",
+  "@ideaWhy": {
+    "placeholders": {
+      "angle": {},
+      "stage": {}
+    }
+  },
+  "ideaStepContext": "Reading campaign context…",
+  "ideaStepTrends": "Searching Google for the latest trends…",
+  "ideaStepCompose": "Putting together content ideas…",
+  "ideaNotes": "Planly idea ({angle}). Trend: {trend}\nReason: {why}",
+  "@ideaNotes": {
+    "placeholders": {
+      "angle": {},
+      "trend": {},
+      "why": {}
+    }
+  },
+  "addedToTimeline": "Added to timeline: {date}",
+  "@addedToTimeline": {
+    "placeholders": {
+      "date": {}
+    }
+  },
+  "addFailed": "Couldn't add. Check your internet connection.",
+  "angleLabel": "Angle: {angle}",
+  "@angleLabel": {
+    "placeholders": {
+      "angle": {}
+    }
+  },
+  "fillGeminiKey": "Enter your Gemini key on the Ads Recommendation page, then try again.",
+  "shakeYourPhone": "Shake your phone",
+  "shakeBody": "One shake, one idea. The shake direction decides the idea's angle.",
+  "shuffleNoShake": "Shuffle without shaking",
+  "ideasForYou": "Ideas for you",
+  "ideaGeneric": "No campaign yet, so this idea is general.",
+  "forCampaign": "For {title}",
+  "@forCampaign": {
+    "placeholders": {
+      "title": {}
+    }
+  },
+  "shakeAgain": "Shake again for a new idea",
+  "builtinIdeaNote": "Built-in Planly idea (random), not AI-generated.",
+  "aiIdeaNote": "AI-generated idea (Gemini). Review it before using.",
+  "alreadyAdded": "Already added",
+  "addToTimeline": "Add to timeline",
+  "shuffleAgain": "Shuffle again",
+  "trendCaps": "TREND",
+  "whyFitsCaps": "WHY IT FITS",
+  "reload": "Reload",
+  "ledgerLoadFailed": "Couldn't load the ledger. Check your internet connection.",
+  "ledgerSubtitle": "A tamper-evident record of content changes and approvals.",
+  "ledgerEmpty": "No records yet. Create or edit content and the actions will be recorded here.",
+  "chainValid": "Chain valid",
+  "chainBroken": "Chain broken",
+  "chainValidBody": "{count, plural, =1{1 block} other{{count} blocks}}, all hashes match.",
+  "@chainValidBody": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "chainBrokenBody": "Mismatch starts at block #{index}. The data was likely changed outside the app.",
+  "@chainBrokenBody": {
+    "placeholders": {
+      "index": {}
+    }
+  },
+  "untitled": "(untitled)",
+  "gameIntro": "Slide the paddle to bounce the ball and break all the bricks. You have 3 lives.",
+  "totalScore": "Total score",
+  "bricksBroken": "Bricks broken",
+  "played": "Played",
+  "bestScore": "Best score: {score}",
+  "@bestScore": {
+    "placeholders": {
+      "score": {}
+    }
+  },
+  "start": "Start",
+  "tapToLaunch": "Tap to launch the ball",
+  "newRecord": "New record! This is your best score.",
+  "reachedLevel": "Nice! You reached level {level}.",
+  "@reachedLevel": {
+    "placeholders": {
+      "level": {}
+    }
+  },
+  "keepGoing": "Keep it up. Try again for a higher score.",
+  "nPoints": "{score} points",
+  "@nPoints": {
+    "placeholders": {
+      "score": {}
+    }
+  },
+  "nBricksBroken": "{count} bricks broken",
+  "@nBricksBroken": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "playAgain": "Play again",
+  "done": "Done"
+}
